@@ -7,15 +7,15 @@ APSARAS (Allocation of PhySicAl devices foR Android teSting) is a distributed te
 ### Dependency  
 `github.com/bitly/go-simplejson`.  
 
-[MooseFS](http://www.moosefs.org/) [optional] in each node.  
+[MooseFS](http://www.moosefs.org/) [optional] on each node.  
 
-`JAVA Runtime Environment` in each node.  
+`JAVA Runtime Environment` on each node.  
 
-`Android SDK` in each node.
+`Android SDK` on each node.
 
 ### Deployment  
 
-#### Build executable files
+#### Build executables
    
 ```
 $ ./make.sh
@@ -118,7 +118,7 @@ $ ./client job [ID]
 
 
 ### Result  
-The testing results will be stored in the shared file. For a appointed job, the reuslts of this job will be stored in the directory with its ID.  
+The testing results will be stored in the shared file. For an appointed job, the results of this job will be saved in the directory with its ID.  
 
 
 
